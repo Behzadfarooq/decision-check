@@ -46,6 +46,7 @@ Tests: `python3 -m unittest test_decisions` in this folder.
 
 ## Known limits
 
+- Tried so far on macOS: with a made-up team's records in both Claude Code and Codex, and with one real set of call transcripts in Claude Code.
 - **The check proves the words, not the judgement.** It cannot tell whether they were a decision or a joke, who said them, when, or whether the agent left out the next sentence. Open the file at the line when it matters.
 - **"Not decided" means not found** in the files that were read, with the searches listed. The search matches words and their English endings, not meaning.
 - A file's date is the first full date in its name, otherwise in its first ten lines, and could be a date they mention. `03/04/2026` is not read, because it means two different days; neither are dates in other languages.
